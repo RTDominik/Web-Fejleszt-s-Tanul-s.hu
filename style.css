@@ -1,0 +1,125 @@
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.home-page {
+  background: linear-gradient(135deg, #3a0ca3, #7209b7);
+}
+.html-page {
+  background: linear-gradient(135deg, #ff7b00, #ffb300);
+}
+.css-page {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+}
+
+
+.main-header {
+  text-align: center;
+  margin-top: 50px;
+}
+.main-header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+}
+.main-header p {
+  opacity: 0.9;
+}
+
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+}
+.tutorial-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  text-align: center;
+}
+.tutorial-box h2 {
+  margin-bottom: 20px;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+  color: white;
+}
+.html-btn {
+  background: #ff9100;
+}
+.html-btn:hover {
+  background: #ffaa33;
+  transform: translateY(-3px);
+}
+.css-btn {
+  background: #00bcd4;
+}
+.css-btn:hover {
+  background: #26e7ff;
+  transform: translateY(-3px);
+}
+
+
+.tutorial-content {
+  width: 90%;
+  max-width: 800px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+.tutorial-content ul {
+  list-style-type: square;
+  line-height: 1.8;
+}
+code {
+  background: rgba(255,255,255,0.2);
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.back-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.8;
+}
